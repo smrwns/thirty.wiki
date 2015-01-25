@@ -1,4 +1,4 @@
-Welcome to the thirty wiki!
+Welcome to the thirty wiki! </br>
 For study, The project will receive initial support (from Allbegray)
 This wiki has been written in Korean.
 English version is not yet scheduled.
