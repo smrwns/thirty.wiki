@@ -28,5 +28,5 @@ English version is not yet scheduled.
 * logback
 * slf4j
 
-### etc
-* domains 통신 방식 (<-> map방식)
+# 동작 패턴
+* domains 방식 (<-> map 방식)
