@@ -16,10 +16,13 @@ English version is not yet scheduled.
 * DOM : jquery 2.1.x
 
 ### DB
-* HSQL
+* H2 (embedded)
 
 ### build
 * maven
 
-### etc
+### templete framework
 * sitemesh
+
+### etc
+* domains 통신 방식 (<-> map방식)
