@@ -24,7 +24,7 @@ English version is not yet scheduled.
 ### page layout and decoration framework
 * sitemesh
 
-### log lib
+### log
 * logback
 * slf4j
 
