@@ -24,5 +24,9 @@ English version is not yet scheduled.
 ### page layout and decoration framework
 * sitemesh
 
+### log lib
+* logback
+* slf4j
+
 ### etc
 * domains 통신 방식 (<-> map방식)
