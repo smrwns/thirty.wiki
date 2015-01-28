@@ -21,7 +21,7 @@ English version is not yet scheduled.
 ### build
 * maven
 
-### templete framework
+### page layout and decoration framework
 * sitemesh
 
 ### etc
